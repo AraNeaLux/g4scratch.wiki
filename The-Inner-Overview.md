@@ -33,19 +33,10 @@ Output tree is managed here
 ### RunAction
 
 ### EventAction
-Currently only used to retrieve primary vertex position
+Currently only used to retrieve primary vertex position.
 
 ### SteppingAction
-Retrieves most of the data
-- particle name
-- event number
-- track number
-- step number
-- Kinetic Energy
-- Total energy deposited along step
-- Process
-- Position 
-- Randomly shifted position (for edep measurements)
+Retrieves most of the data given to the output manager.
 
 ## MyOutputManager.h, MyOutputManager.cxx
 Contains our command to fill the tree  
