@@ -42,5 +42,24 @@ Retrieves most of the data
 - Randomly shifted position (for edep measurements)
 
 ## MyOutputManager.h, MyOutputManager.cxx
-
-
+Contains our command to fill the tree  
+Branches:
+- EventID (int)
+- TrackID (int)
+- StepNum (int)
+- SubStepNum (int, currently not in use)
+- ParticleName (std::string)
+- Process (int)
+  - 0: Transportation
+  - 2: hIoni
+  - 3: CoulombScat
+  - 4: ionIoni
+  - 5: hadElastic
+  - 
+- ke (double)
+- edep (double)
+- x (double)
+- xdep (double)
+- y (double)
+- z (double)
+- postpos (TVector3)
