@@ -15,6 +15,9 @@ A ROOT file which generates the world setup and saves it to a GDML file.
 ## MyPhysicsList.h
 Not currently used in favor of the QGSP_BERT physics list, uses constructors G4EmStandardPhysics_option4(), G4DecayPhysics(), G4HadronElasticPhysicsXS(), and creates a step limiting process. 
 
+## MyStepMax.h
+Code for a step limiting process. Checks if the particle should have the process, then applies the limit.
+
 ## MyPrimaryGeneratorAction.h
 Has two options, to create a single particle with momentum, or an all-direction gamma source at the origin. 
 
@@ -55,7 +58,7 @@ Branches:
   - 3: CoulombScat
   - 4: ionIoni
   - 5: hadElastic
-  - 
+  - 57005: not tracked
 - ke (double)
 - edep (double)
 - x (double)
@@ -63,3 +66,11 @@ Branches:
 - y (double)
 - z (double)
 - postpos (TVector3)
+
+## MyDrawGraph.c
+
+## Not currently implemented
+- MyHit.h
+- MySensitiveDetector.h, MySensitiveDetector.cxx
+- MyDrawHistFromTree.c
+
