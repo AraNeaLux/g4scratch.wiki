@@ -1,4 +1,3 @@
-# basic.c
 Holds our `main()` function! 
 
 ### Prints "hello" when called
