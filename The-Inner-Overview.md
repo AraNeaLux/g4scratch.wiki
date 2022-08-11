@@ -44,7 +44,7 @@ Branches:
 - EventID (int)
 - TrackID (int)
 - StepNum (int)
-- SubStepNum (int, currently not in use)
+- Volume (int)
 - ParticleName (std::string)
 - Process (int)
   - 0: Transportation
