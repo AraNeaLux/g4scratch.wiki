@@ -11,8 +11,8 @@ The main function creates a G4GDMLParser, which is able to read, write, and do o
 Creates a [MyRunManager](https://github.com/AraNeaLux/g4scratch/wiki/MyRunManager.h). This uses three vital things: 
 - [MyDetectorConstructionGDML](https://github.com/AraNeaLux/g4scratch/wiki/MyDetectorConstructionGDML.h)
 - PhysicsList (varies)
-- [MyPrimaryGeneratorAction](https://github.com/AraNeaLux/g4scratch/wiki/MyPrimaryGeneratorAction.h)
-There is another file, [MyDetectorConstruction](https://github.com/AraNeaLux/g4scratch/wiki/MyDetectorConstruction.h), which builds a geometry within Geant4, but it is deprecated.  
+- [MyPrimaryGeneratorAction](https://github.com/AraNeaLux/g4scratch/wiki/MyPrimaryGeneratorAction.h)  
+There is another file, [MyDetectorConstruction](https://github.com/AraNeaLux/g4scratch/wiki/MyDetectorConstruction.h), which builds a geometry within Geant4, but it is deprecated.    
 Typically, for the Physics List we will use [MyPhysicsList](https://github.com/AraNeaLux/g4scratch/wiki/MyPhysicsList.h), but we have also used FTFP_BERT and QBBC. 
   
 We also introduce some other classes:
