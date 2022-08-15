@@ -1,0 +1,1 @@
+Working setup: 5MeV alpha, gold foil of 1um
