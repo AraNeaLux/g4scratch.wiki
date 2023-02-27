@@ -35,14 +35,20 @@ Not currently used, Code for a step limiting process. Checks if the particle sho
 
 ## scripts/
 
-### simplegeometry.c
-A ROOT file which generates the world setup and saves it to a GDML file. 
+### MyDrawGraph.c
+A ROOT script with several functions to display Rutherford scattering plots.
+
+### MyImpl.c
+A ROOT script with several functions to display implantation plots.
 
 ### readGDML.c
-A ROOT file which reads simplegeometry.gdml
+A ROOT script which reads simplegeometry.gdml
 
-### MyDrawGraph.c
+### rutherfordsetup.c
+A ROOT script which generates a Rutherford scattering setup and saves it to a GDML file (simplegeometry.gdml). 
 
+### simplegeometry.c
+A ROOT script which generates a simple implantation setup and saves it to a GDML file (simplegeometry.gdml).
 
 ## src/ 
 
