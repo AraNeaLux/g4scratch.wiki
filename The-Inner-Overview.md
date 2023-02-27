@@ -3,6 +3,9 @@
 ## basic.c
 This is the crux of our simulation. It contains the main program, which starts the Run Manager. The Run Manager handles the other classes, the most important of which are the Detector Construction, the Physics List, and the Particle Generator. In our case, it also handles the Run, Event, and Stepping Actions, as well as the GDML Parser and our OutputManager. basic.c determines how many events to run.
 
+## compile.sh
+A bash file which compiles the simulation.
+
 ## include/
 
 ### MyDetectorConstruction.h
